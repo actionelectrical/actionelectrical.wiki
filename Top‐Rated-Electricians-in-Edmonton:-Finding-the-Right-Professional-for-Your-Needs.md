@@ -16,7 +16,9 @@
 </li>
 </ul>
 <h3>Services Offered by Electricians in Edmonton</h3>
-<p>[Electricians in Edmonton](https://www.actionelectrical.net/) offer a wide range of services to meet various needs. Some common services include:</p>
+<p><a href="https://www.actionelectrical.net/">Electricians in Edmonton</a> offer a wide range of services to meet various needs. Some common services include:</p>
+
+![](https://www.actionelectrical.net/public/uploads/images/fullcircle_wht4/1463000044-773w_fullcircle_wht4.png)
 <h4><strong>Residential Electrical Services</strong></h4>
 <ul data-spread="false">
 <li>
