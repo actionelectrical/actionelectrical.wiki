@@ -16,7 +16,7 @@
 </li>
 </ul>
 <h2 data-start="1597" data-end="1648">Steps in the Solar Panels Installation Process</h2>
-<p data-start="1650" data-end="1788">Installing <a href="/divisions/energy-division"><span data-sheets-root="1">solar panels installation</span></a> involves a few critical steps to ensure maximum efficiency and safety. Here&rsquo;s a simple breakdown of the process:</p>
+<p data-start="1650" data-end="1788">Installing <a href="https://www.actionelectrical.net/divisions/energy-division"><span data-sheets-root="1">solar panels installation</span></a> involves a few critical steps to ensure maximum efficiency and safety. Here&rsquo;s a simple breakdown of the process:</p>
 <p data-start="1650" data-end="1788"><img style="display: block; margin-left: auto; margin-right: auto;" src="https://www.actionelectrical.net/public/uploads/images/dji_0236actionlpt014/1710361513-773w_dji_0236actionlpt014.jpg" alt="" width="550" height="310" /></p>
 <ol data-start="1790" data-end="2938">
 <li data-start="1790" data-end="2014">
